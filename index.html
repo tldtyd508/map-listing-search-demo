@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Map Listing Search Demo</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="map-panel">
+        <div class="map-header">
+          <strong>지식산업센터 매물 지도</strong>
+          <span id="result-count">0건</span>
+        </div>
+        <div id="map" class="mock-map"></div>
+      </section>
+      <section class="list-panel">
+        <div class="filters">
+          <input id="keyword" placeholder="단지명 검색" />
+          <select id="dealType">
+            <option value="">전체 거래</option>
+            <option value="매매">매매</option>
+            <option value="임대">임대</option>
+            <option value="전매">전매</option>
+          </select>
+          <select id="maxPrice">
+            <option value="">가격 전체</option>
+            <option value="10000">1억 이하</option>
+            <option value="30000">3억 이하</option>
+            <option value="50000">5억 이하</option>
+          </select>
+        </div>
+        <div id="listing-list" class="listing-list"></div>
+      </section>
+    </main>
+    <script src="./src/app.js"></script>
+  </body>
+</html>
+
